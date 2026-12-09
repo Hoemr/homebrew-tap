@@ -1,6 +1,6 @@
 cask "foldday" do
-  version "1.3.5"
-  sha256 "50bca95a9ef009586dff4b1fa31f8a2f71c87bfd21901aa29d004aa5c9365dfc"
+  version "1.3.6"
+  sha256 "d92943ebce9d50686436c7dc8f7a418aaea0aa3b4004d0823a5372073faccafe"
 
   url "https://github.com/Hoemr/FoldDay/releases/download/v#{version}/FoldDay.app.zip"
   name "FoldDay"
