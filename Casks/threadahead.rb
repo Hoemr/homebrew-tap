@@ -1,6 +1,6 @@
 cask "threadahead" do
-  version "1.17.0"
-  sha256 "120b66fcc5abba7ae0e4cade0bce35ff777dadfc743af66306f822665fa032e3"
+  version "1.18.0"
+  sha256 "5457edaa099c4907506245b8eb8c9db00ca4d9f12861c630febb781c54443367"
 
   url "https://github.com/Hoemr/ThreadAhead/releases/download/v#{version}/ThreadAhead.dmg"
   name "ThreadAhead"
